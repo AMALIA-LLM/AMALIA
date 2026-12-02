@@ -164,6 +164,15 @@ print(answer)
 ~~~
 
 
+### Running on Apple silicon with MLX
+
+LayerX Labs publishes a [4-bit MLX conversion of AMALIA-9B-0626-DPO](https://huggingface.co/layerx-labs/AMALIA-9B-0626-DPO-MLX-4bit). On a Mac with Apple silicon, start an interactive chat with this community checkpoint using [MLX LM](https://github.com/ml-explore/mlx-lm).
+
+~~~shell
+python -m pip install mlx-lm
+mlx_lm.chat --model layerx-labs/AMALIA-9B-0626-DPO-MLX-4bit
+~~~
+
 ### Interacting with the AMALIA-VL
 
 AMALIA also has been developed both in language-only and vison-language variants. In order to interact with the VLM variant, first serve the vision-language variant, here we will use `amalia-llm/AMALIA-VL-DPO`. After serving with the command above, the model will be at http://localhost:8000, and we can interact with it, like before, either on the terminal via `curl` or using a Python script using the `requests` or `openai` libraries.
